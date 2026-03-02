@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBC SHOP</title>
+
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f4f9ff;
+}
+
+header{
+background:#007bff;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.products{
+display:grid;
+grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+padding:10px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:#007bff;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+form{
+padding:20px;
+background:white;
+margin:20px;
+border-radius:10px;
+}
+
+input,textarea,select{
+width:100%;
+padding:10px;
+margin:5px 0;
+}
+
+footer{
+text-align:center;
+padding:15px;
+background:#007bff;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MBC SHOP</h1>
+<p>where quality meets perfection</p>
+</header>
+
+<section class="products">
+
+<div class="card">
+<img src="https://i.ibb.co/fGHMZ057/IMG-20251223-090013.png">
+<h3>Pyramid Shape</h3>
+<p>₹14</p>
+<button onclick="selectProduct('Pyramid Shape')">Order</button>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/mC166HDk/IMG-20251223-085958.png">
+<h3>Wine Shape</h3>
+<p>₹14</p>
+<button onclick="selectProduct('Wine Shape')">Order</button>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/XxWwThhH/IMG-20251223-073354.png">
+<h3>Round Shape</h3>
+<p>₹14</p>
+<button onclick="selectProduct('Round Shape')">Order</button>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/H09TKV7/a-Add-best-background-1.jpg">
+<h3>Square Shape</h3>
+<p>₹7</p>
+<button onclick="selectProduct('Square Shape')">Order</button>
+</div>
+
+<div class="card">
+<img src="https://i.ibb.co/kgyQmKMD/IMG-20251222-215440.png">
+<h3>Straight Shape</h3>
+<p>₹14</p>
+<button onclick="selectProduct('Straight Shape')">Order</button>
+</div>
+
+</section>
+
+<form action="https://formsubmit.co/Patelmammu1212@gmail.com" method="POST">
+
+<h2>Order Form</h2>
+
+<input type="hidden" name="_captcha" value="false">
+
+<label>Product</label>
+<input id="product" name="Product" required>
+
+<label>Quantity</label>
+<input type="number" name="Quantity" required>
+
+<label>Name</label>
+<input name="Name" required>
+
+<label>Phone</label>
+<input name="Phone" required>
+
+<label>Address</label>
+<textarea name="Address" required></textarea>
+
+<button type="submit">Place Order</button>
+
+</form>
+
+<footer>
+<p>Dhar, Madhya Pradesh | COD Available</p>
+</footer>
+
+<script>
+function selectProduct(p){
+document.getElementById("product").value = p;
+window.scrollTo(0, document.body.scrollHeight);
+}
+</script>
+
+</body>
+</html>
